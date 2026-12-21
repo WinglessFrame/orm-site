@@ -28,10 +28,8 @@
 .btn--small::before { content: ""; position: absolute; inset: -4px -2px; }
 
 .btn--prominent { background: var(--accent-fill); color: #ffffff; }
-.btn--prominent:hover { background: var(--accent-text); }
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) .btn--prominent:hover { background: var(--accent); }
-}
+/* Hover darkens the fill, so white text keeps >= 4.5:1 in both appearances */
+.btn--prominent:hover { background: color-mix(in srgb, var(--accent-fill) 86%, #000000); }
 .btn--tinted { background: var(--fill-2); color: var(--accent-text); }
 .btn--tinted:hover { background: var(--fill); }
 .btn--plain {
