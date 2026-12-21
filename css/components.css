@@ -1,0 +1,44 @@
+/* Components: buttons, cards, chips, grouped lists, segmented control, fields. */
+
+/* ---------- Buttons (buttons.md > Style: one or two prominent per view) ---------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  min-height: 50px;
+  min-width: 44px;
+  padding: 0 var(--space-6);
+  border: 0;
+  border-radius: var(--radius-pill);
+  font: 600 var(--text-headline) / 1 var(--font);
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform var(--dur-fast) ease-out, background-color var(--dur-fast) ease-out, opacity var(--dur-fast) ease-out;
+}
+.btn:hover { text-decoration: none; }
+.btn:active { transform: scale(0.97); opacity: 0.85; }
+.btn--small {
+  min-height: 36px;
+  padding: 0 var(--space-4);
+  font-size: var(--text-subhead);
+  position: relative;
+}
+/* 44 px hit region around the small button without changing its look */
+.btn--small::before { content: ""; position: absolute; inset: -4px -2px; }
+
+.btn--prominent { background: var(--accent-fill); color: #ffffff; }
+.btn--prominent:hover { background: var(--accent-text); }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .btn--prominent:hover { background: var(--accent); }
+}
+.btn--tinted { background: var(--fill-2); color: var(--accent-text); }
+.btn--tinted:hover { background: var(--fill); }
+.btn--plain {
+  background: none;
+  color: var(--accent-text);
+  font-weight: 400;
+  padding: 0 var(--space-2);
+}
+.btn--plain:hover { text-decoration: underline; }
+.btn .chev { width: 0.7em; height: 0.7em; }
