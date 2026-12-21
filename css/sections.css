@@ -389,3 +389,32 @@
   .metrics { grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: var(--space-16); }
   .metrics__intro { position: sticky; top: calc(var(--header-h) + var(--space-8)); }
 }
+
+/* ---------- Final call to action ---------- */
+.cta {
+  background:
+    radial-gradient(50% 60% at 50% 0%, color-mix(in srgb, var(--accent) 9%, transparent), transparent 70%),
+    var(--bg);
+}
+.cta__title { font-size: clamp(2.25rem, 1.5rem + 3.4vw, 4rem); letter-spacing: -0.03em; }
+.contact-form {
+  display: grid;
+  gap: var(--space-5);
+  max-width: 760px;
+  margin-inline: auto;
+  padding: clamp(var(--space-5), 4vw, var(--space-8));
+  border-radius: var(--radius-xl);
+  background: var(--bg-cell);
+  box-shadow: var(--shadow-float);
+}
+.contact-form__footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3) var(--space-5);
+  padding-top: var(--space-2);
+}
+@media (min-width: 640px) {
+  .contact-form { grid-template-columns: 1fr 1fr; }
+  .field-group--wide { grid-column: 1 / -1; }
+}

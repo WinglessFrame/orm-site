@@ -350,6 +350,45 @@
         </ul>
       </div>
     </section>
+
+    <!-- Final call to action -->
+    <section id="contact" class="section cta" aria-labelledby="contact-title">
+      <div class="container">
+        <header class="section-head section-head--center">
+          <span class="eyebrow">Contact</span>
+          <h2 id="contact-title" class="section-title cta__title">Find out what the internet says about your brand.</h2>
+          <p class="section-lede">Tell us about your brand. We’ll look at your mentions, reviews, search results and AI answers, and suggest where to start.</p>
+        </header>
+
+        <!-- Static site: point the action at your form handler (see README). -->
+        <form class="contact-form" action="/api/contact" method="post">
+          <div class="field-group">
+            <label class="field-label" for="f-name">Name</label>
+            <input class="field" id="f-name" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div class="field-group">
+            <label class="field-label" for="f-email">Work email</label>
+            <input class="field" id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required>
+          </div>
+          <div class="field-group">
+            <label class="field-label" for="f-company">Company, brand or product</label>
+            <input class="field" id="f-company" name="company" type="text" autocomplete="organization" required>
+          </div>
+          <div class="field-group">
+            <label class="field-label" for="f-site">Website <span class="field-optional">(optional)</span></label>
+            <input class="field" id="f-site" name="website" type="url" autocomplete="url" inputmode="url" placeholder="https://">
+          </div>
+          <div class="field-group field-group--wide">
+            <label class="field-label" for="f-message">What concerns you about your reputation? <span class="field-optional">(optional)</span></label>
+            <textarea class="field field--area" id="f-message" name="message" rows="4" placeholder="For example: negative reviews, search results for our name, a crisis, a product launch"></textarea>
+          </div>
+          <div class="contact-form__footer field-group--wide">
+            <button class="btn btn--prominent" type="submit">Send Request</button>
+            <p class="t-footnote t-secondary">We use your details only to reply to this request.</p>
+          </div>
+        </form>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
