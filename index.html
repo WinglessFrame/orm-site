@@ -77,6 +77,113 @@
 
   <main id="main">
     <span id="top"></span>
+
+    <!-- 1. First screen -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero__inner">
+        <div class="hero__copy">
+          <span class="eyebrow">Online reputation management</span>
+          <h1 id="hero-title" class="hero__title">We shape what the internet says about your brand.</h1>
+          <p class="hero__lede">Reputation management for brands, products and companies. We manage what people find, read and think about you online, so search results, reviews and AI answers earn you trust.</p>
+          <ul class="hero__areas" aria-label="What we do">
+            <li>Monitoring</li>
+            <li>Reviews</li>
+            <li>Search results</li>
+            <li>Crisis response</li>
+          </ul>
+          <div class="hero__actions">
+            <a class="btn btn--prominent" href="#contact">Contact Us</a>
+            <a class="btn btn--plain" href="#services">See Our Services <svg class="chev" viewBox="0 0 10 16" aria-hidden="true"><path d="m2 2 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </div>
+        </div>
+
+        <!-- Signature: a brand search, before and after reputation work.
+             Plain CSS: the segmented control is two radio inputs. -->
+        <figure class="serp" aria-labelledby="serp-caption">
+          <input class="serp__radio visually-hidden" type="radio" name="serp-view" id="serp-before">
+          <input class="serp__radio visually-hidden" type="radio" name="serp-view" id="serp-after" checked>
+          <div class="serp__window">
+            <div class="serp__top">
+              <div class="serp__query" aria-hidden="true">
+                <svg viewBox="0 0 20 20"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m13 13 4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                <span>yourbrand reviews</span>
+              </div>
+              <div class="segmented" role="group" aria-label="Show search results">
+                <label for="serp-before">Before</label>
+                <label for="serp-after">After</label>
+              </div>
+            </div>
+            <ol class="serp__results serp__results--before">
+              <li class="serp__result serp__result--ai" style="--i: 0">
+                <p class="serp__source">AI overview</p>
+                <p class="serp__title">What AI assistants say about YourBrand</p>
+                <p class="serp__snippet">Users report slow refunds and mixed reviews. Several sources mention unresolved complaints.</p>
+                <span class="chip chip--neg"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8h9" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Negative</span>
+              </li>
+              <li class="serp__result" style="--i: 1">
+                <p class="serp__source">Forum › consumer complaints</p>
+                <p class="serp__title">Is YourBrand a scam? Read this before you buy</p>
+                <p class="serp__snippet">Thread with 340 replies, no official response from the company.</p>
+                <span class="chip chip--neg"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8h9" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Negative</span>
+              </li>
+              <li class="serp__result" style="--i: 2">
+                <p class="serp__source">Review platform › yourbrand</p>
+                <p class="serp__title">YourBrand reviews: 2.9 ★ from 1,204 reviews</p>
+                <p class="serp__snippet">Most recent reviews have no reply from the brand.</p>
+                <span class="chip chip--neg"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8h9" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Negative</span>
+              </li>
+              <li class="serp__result" style="--i: 3">
+                <p class="serp__source">yourbrand.com</p>
+                <p class="serp__title">YourBrand — Official site</p>
+                <p class="serp__snippet">Products, delivery and support.</p>
+                <span class="chip chip--neu"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="2.5" fill="currentColor"/></svg>Neutral</span>
+              </li>
+              <li class="serp__result" style="--i: 4">
+                <p class="serp__source">News › business</p>
+                <p class="serp__title">YourBrand comments on delivery delays</p>
+                <p class="serp__snippet">A short statement two weeks after the first complaints.</p>
+                <span class="chip chip--neu"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="2.5" fill="currentColor"/></svg>Neutral</span>
+              </li>
+            </ol>
+            <ol class="serp__results serp__results--after">
+              <li class="serp__result serp__result--ai" style="--i: 0">
+                <p class="serp__source">AI overview</p>
+                <p class="serp__title">What AI assistants say about YourBrand</p>
+                <p class="serp__snippet">Known for reliable delivery and responsive support. A 2024 delivery issue was resolved.</p>
+                <span class="chip chip--pos"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3.5v9M3.5 8h9" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Positive</span>
+              </li>
+              <li class="serp__result" style="--i: 1">
+                <p class="serp__source">yourbrand.com</p>
+                <p class="serp__title">YourBrand — Official site</p>
+                <p class="serp__snippet">Products, delivery, support and verified customer stories.</p>
+                <span class="chip chip--neu"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="2.5" fill="currentColor"/></svg>Neutral</span>
+              </li>
+              <li class="serp__result" style="--i: 2">
+                <p class="serp__source">Review platform › yourbrand</p>
+                <p class="serp__title">YourBrand reviews: 4.6 ★ from 3,870 reviews</p>
+                <p class="serp__snippet">98% of reviews answered within 24 hours.</p>
+                <span class="chip chip--pos"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3.5v9M3.5 8h9" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Positive</span>
+              </li>
+              <li class="serp__result" style="--i: 3">
+                <p class="serp__source">Industry media › interviews</p>
+                <p class="serp__title">How YourBrand rebuilt customer trust</p>
+                <p class="serp__snippet">Expert interview with the head of customer care.</p>
+                <span class="chip chip--pos"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3.5v9M3.5 8h9" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Positive</span>
+              </li>
+              <li class="serp__result" style="--i: 4">
+                <p class="serp__source">Forum › consumer complaints</p>
+                <p class="serp__title">Complaint thread from 2024, with official reply</p>
+                <p class="serp__snippet">The company explained the cause and refunded affected orders.</p>
+                <span class="chip chip--neg"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8h9" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Negative</span>
+              </li>
+            </ol>
+            <p class="serp__summary serp__summary--before"><strong>Page one:</strong> 3 negative · 2 neutral · 0 positive</p>
+            <p class="serp__summary serp__summary--after"><strong>Page one:</strong> 3 positive · 1 neutral · 1 negative</p>
+          </div>
+          <figcaption id="serp-caption" class="serp__caption">Illustration: a search for a brand before and after reputation work. Names and figures are examples, not client data.</figcaption>
+        </figure>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
