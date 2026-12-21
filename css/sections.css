@@ -361,3 +361,31 @@
   line-height: 1.45;
   color: var(--label-2);
 }
+
+/* ---------- What we measure ---------- */
+.metrics {
+  display: grid;
+  gap: var(--space-8);
+  align-items: start;
+}
+.metrics__intro .section-head { margin-bottom: var(--space-8); }
+.promise {
+  padding: var(--space-5) var(--space-6);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--separator);
+}
+.promise__title {
+  font-family: var(--font);
+  font-size: var(--text-headline);
+  font-weight: 600;
+}
+.promise__text {
+  margin-top: var(--space-2);
+  font-size: var(--text-subhead);
+  line-height: 1.45;
+  color: var(--label-2);
+}
+@media (min-width: 900px) {
+  .metrics { grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: var(--space-16); }
+  .metrics__intro { position: sticky; top: calc(var(--header-h) + var(--space-8)); }
+}

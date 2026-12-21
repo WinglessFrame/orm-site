@@ -59,3 +59,54 @@
 .chip--pos { background: var(--positive-fill); color: var(--positive-text); }
 .chip--neg { background: var(--negative-fill); color: var(--negative-text); }
 .chip--neu { background: var(--fill-2); color: var(--neutral-text); }
+
+/* ---------- Grouped list (lists-and-tables.md) ---------- */
+.list {
+  background: var(--bg-cell);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+}
+.list-row {
+  position: relative;
+  display: grid;
+  grid-template-columns: 32px minmax(0, 1fr);
+  align-items: start;
+  gap: var(--space-4);
+  min-height: 44px;
+  padding: var(--space-4) var(--space-5);
+}
+.list-row + .list-row::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: calc(var(--space-5) + 32px + var(--space-4));
+  right: 0;
+  height: 0.5px;
+  background: var(--separator);
+}
+.list-row__icon {
+  width: 32px;
+  height: 32px;
+  padding: 6px;
+  border-radius: 8px;
+  background: var(--accent-fill);
+  color: #ffffff;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.list-row__title {
+  font-family: var(--font);
+  font-size: var(--text-headline);
+  font-weight: 600;
+  line-height: 1.3;
+}
+.list-row__text {
+  margin-top: 2px;
+  font-size: var(--text-subhead);
+  line-height: 1.4;
+  color: var(--label-2);
+}
