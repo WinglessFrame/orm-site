@@ -8,7 +8,7 @@ visitors into enquiries. Every section carries one idea:
 
 ## Stack
 
-Plain HTML and CSS. No build step, no JavaScript, no external fonts or images.
+Plain HTML and CSS. No build step, no JavaScript, no third-party requests.
 
 The visual language follows the
 [apple-design skill](https://github.com/dickwu/apple-design-skill) (MIT): its
@@ -92,3 +92,23 @@ form service).
 
 These terms appear across the site: reputation, trust, mentions, reviews,
 sentiment, search results, crisis, monitoring, brand perception, AI search.
+
+## Design variants
+
+Four designs with the same approved copy. The bar at the bottom switches
+between them; it is plain links, so each design has its own shareable URL.
+
+| Switcher | Path | Design skill | Idea |
+| --- | --- | --- | --- |
+| Apple | `/` | apple-design | The original |
+| Impeccable | `/variants/impeccable/` | impeccable | Press-cuttings bureau: mentions clipped and pasted on slips |
+| Pro Max | `/variants/ui-ux-pro-max/` | ui-ux-pro-max | Trust & Authority: navy, bento grid, before and after side by side |
+| Frontend | `/variants/frontend-design/` | frontend-design | Search rank shown as type size and width |
+
+Each variant is one `index.html` and one `style.css`, so a rejected design can
+be deleted as a folder. Until one is chosen, a copy change must be made in all
+four pages. The three new pages are `noindex`. To remove the switcher, delete
+`css/switcher.css`, its `<link>` and the `<nav class="switcher">` block.
+
+Variant fonts are self-hosted from Google Fonts under the SIL Open Font
+License: Besley, Libre Franklin, Lexend, Source Sans 3, Mona Sans.
