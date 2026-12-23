@@ -42,8 +42,9 @@ assets/favicon.svg    brand mark (search lens with a check)
    signature element.
 2. **Services** — eight services, from monitoring and sentiment analysis to
    reputation in AI search.
-3. **What is ORM** — the cycle monitoring → analysis → response →
-   strengthening, then what we work with: brand, product, company.
+3. **How online reputation management works** — the cycle monitoring →
+   analysis → response → strengthening, then what we manage: brand,
+   product, company.
 4. **What we measure** — five indicators, plus a plain "what we don't
    promise" note (no "we delete 100% of negative content").
 5. **Contact** — "Find out what the internet says about your brand." and an
